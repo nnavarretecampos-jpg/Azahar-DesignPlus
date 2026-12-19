@@ -1,133 +1,69 @@
-![Azahar Emulator](https://azahar-emu.org/resources/images/logo/azahar-name-and-logo.svg)
+# Azahar DesignPlus
 
-![Current Release](https://img.shields.io/github/v/release/azahar-emu/azahar?label=Current%20Release)
-![Current Prerelease](https://img.shields.io/github/v/release/azahar-emu/azahar?include_prereleases&label=Current%20Prerelease)
-
-![GitHub Downloads](https://img.shields.io/github/downloads/azahar-emu/azahar/total?logo=github&label=GitHub%20Downloads)
-![Google Play Downloads](https://playbadges.pavi2410.com/badge/downloads?id=io.github.lime3ds.android&pretty&label=Play%20Store%20Downloads)
-![Flathub Downloads](https://img.shields.io/flathub/downloads/org.azahar_emu.Azahar?logo=flathub&label=Flathub%20Downloads)
-![CI Build Status](https://github.com/azahar-emu/azahar/actions/workflows/build.yml/badge.svg)
-
-**Azahar** is a free and open-source high level Nintendo 3DS emulator for PC and mobile devices. Our goal is to give 3DS owners a place to enjoy their library of titles with improvements to the original hardware, such as higher resolutions, modern controllers or save states. The emulator also serves as a debugging hub for homebrew developers and as a research and preservation platform for the 3DS ecosystem.
-
-The project continues the legacy of **Citra** and is actively developed by a community of contributors.
-
-*Azahar is not affiliated with or endorsed by Nintendo.*
-
-# Installation
-
-### Windows
-
-Azahar is available as both an installer and a zip archive.
-
-Download the latest release in your preferred format from the [Releases](https://github.com/azahar-emu/azahar/releases) page.
-
-If you are unsure of whether you want to use MSVC or MXE, use MXE.
+**An independent modification of Azahar focused on dual-screen design, usability, and visual presentation.**
 
 ---
 
-### MacOS
+## About
 
-To download a build that will work on all Macs, you can download the `macos-universal` build on the [Releases](https://github.com/azahar-emu/azahar/releases) page.
+Azahar DesignPlus is an independent modification of [Azahar](https://github.com/azahar-emu/azahar), an open-source Nintendo 3DS emulator.
 
-Alternatively, if you wish to download a build specifically for your Mac, you can choose either:
+This project focuses on improving the experience of using two virtual screens on a single physical display, addressing the usability and visual challenges that come with this arrangement.
 
-- `macos-arm64` for Apple Silicon Macs
-- `macos-x86_64` for Intel Macs
+Its goal is to make dual-screen emulation more convenient, intuitive, and visually appealing through alternative screen layouts, dynamic transitions, and new interaction methods.
+
+Rather than replacing or competing with the original project, DesignPlus aims to complement it by exploring new ways to experience the emulator.
+
+## Why this project?
+
+Two-screen emulation presents unique challenges, especially on mobile devices, where physical screen space is limited.
+
+DesignPlus explores alternative approaches to screen presentation, giving users more flexibility in how they interact with both screens.
+
+**Ultimately, this project exists to improve the user experience and help more people discover and appreciate Azahar.**
+
+I hope that these modifications encourage people to explore the original emulator, support its development team, and recognize the work of the contributors who make it possible.
+
+## Development status
+
+**Phase 1 — Initial Functional Release**
+
+The first functional Android implementation is available, featuring an alternative screen design and its associated interaction features.
+
+Further layouts, improvements, and refinements are planned as development progresses.
+
+## Independence & Disclaimer
+
+Azahar DesignPlus is an independently developed community project.
+
+- It is not an official Azahar release.
+- It is not affiliated with, endorsed by, sponsored by, or officially associated with the Azahar development team.
+- It is not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd.
+- This project does not incorporate Nintendo proprietary source code.
+- Original Azahar code and third-party components remain subject to their respective copyrights and licenses.
+
+All original trademarks, names, and intellectual property belong to their respective owners.
+
+## Licensing & Attribution
+
+Azahar DesignPlus is derived from [Azahar](https://github.com/azahar-emu/azahar), which is distributed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
+
+This project retains the applicable licensing requirements and copyright notices of the original software.
+
+Original modifications and contributions developed specifically for DesignPlus are maintained independently.
+
+For licensing information, please refer to the repository's `LICENSE` file and the applicable third-party notices.
+
+## Acknowledgements
+
+Special thanks to the **Azahar development team and all original contributors** for their work on the emulator.
+
+This project would not exist without their efforts and the foundations they have established.
+
+If you enjoy using DesignPlus, consider visiting the [official Azahar repository](https://github.com/azahar-emu/azahar), exploring the original project, and supporting its developers.
+
+Their work deserves recognition.
 
 ---
 
-### Android
-
-There are two variants of Azahar available on Android, those being the Vanilla and Google Play builds.
-
-The Vanilla build is technically superior, as it uses an alternative method of file management which is faster, but isn't permitted on the Google Play store.
-
-For most users, we currently recommended downloading Azahar on Android via the Google Play Store for ease of accessibility:
-
-<a href='https://play.google.com/store/apps/details?id=io.github.lime3ds.android'><img width='180' alt='Get it on Google Play' src='https://raw.githubusercontent.com/pioug/google-play-badges/06ccd9252af1501613da2ca28eaffe31307a4e6d/svg/English.svg'/></a>
-
-Alternatively, you can install the app using Obtainium, allowing you to use the Vanilla variant:
-1. Download and install Obtainium from [here](https://github.com/ImranR98/Obtainium/releases) (use the file named `app-release.apk`)
-2. Open Obtainium and click 'Add App'
-3. Type `https://github.com/azahar-emu/azahar` into the 'App Source URL' section
-4. Click 'Add'
-5. Click 'Install', and select the preferred variant
-
-If you wish, you can also simply install the latest APK from the [Releases](https://github.com/azahar-emu/azahar/releases) page.
-
-Keep in mind that you will not recieve automatic updates when installing via the APK.
-
----
-
-### Linux
-
-The recommended format for using Azahar on Linux is the Flatpak available on Flathub:
-
-<a href='https://flathub.org/apps/org.azahar_emu.Azahar'><img width='180' alt='Download on Flathub' src='https://dl.flathub.org/assets/badges/flathub-badge-en.png'/></a>
-
-Azahar is also available as an AppImage on the [Releases](https://github.com/azahar-emu/azahar/releases) page.
-
-# Build instructions
-
-Please refer this repository's [wiki](https://github.com/azahar-emu/azahar/wiki/Building-From-Source) for build instructions
-
-# How can I contribute?
-
-### Pull requests
-
-If you want to implement a change and have the technical capability to do so, we would be happy to accept your contributions.
-
-If you are contributing a new feature, it is highly suggested that you first make a Feature Request issue to discuss the addition before writing any code. This is to ensure that your time isn't wasted working on a feature which isn't deemed appropriate for the project.
-
-After creating a pull request, please don't repeatedly merge `master` into your branch. A maintainer will update the branch for you if/ when it is appropriate to do so.
-
-### Language translations
-
-Additionally, we are accepting language translations on [Transifex](https://app.transifex.com/azahar/azahar). If you know a non-english language listed on our Transifex page, please feel free to contribute.
-
-> [!NOTE]
-> We are not currently accepting new languages for translation. Please do not request for new languages or language variants to be added.
-
-### Compatibility reports
-
-Even if you don't wish to contribute code or translations, you can help the project by reporting game compatibility data to our compatibility list.
-
-To do so, simply read https://github.com/azahar-emu/compatibility-list/blob/master/CONTRIBUTING.md and follow the instructions.
-
-Contributing compatibility data helps more accurately reflect the current capabilities of the emulator, so it would be highly appreciated if you could go through the reporting process after completing a game.
-
-# Minimum requirements
-
-Below are the minimum requirements to run Azahar:
-
-### Desktop
-
-```
-Operating System: Windows 10 (64-bit), MacOS 13.4 (Ventura), or modern 64-bit Linux
-CPU: x86-64/ARM64 CPU (Windows for ARM not supported).
-     Single core performance higher than 1,800 on Passmark.
-     SSE4.2 required on x86_64.
-GPU: OpenGL 4.3 or Vulkan 1.1 support
-Memory: 2GB of RAM. 4GB is recommended
-```
-### Android
-
-```
-Operating System: Android 10.0+ (64-bit)
-CPU: Snapdragon 835 SoC or better
-GPU: OpenGL ES 3.2 or Vulkan 1.1 support
-Memory: 2GB of RAM. 4GB is recommended
-```
-
-# What's next?
-
-We share public roadmaps for upcoming releases in the form of GitHub milestones.
-
-You can find these at https://github.com/azahar-emu/azahar/milestones.
-
-# Join the conversation
-
-We have a community Discord server where you can chat about the project, keep up to date with the latest announcements, or coordinate emulator development.
-
-Join at https://discord.gg/4ZjMpAp3M6
+*An independent community project built upon the work of others, with the goal of making that work even more enjoyable to use.*
